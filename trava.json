@@ -1,4 +1,7 @@
 {
   "travado": false,
-  "mensagem": ""
+  "mensagem": "",
+  "programas": {
+    "superavit": { "travado": false, "mensagem": "" }
+  }
 }
