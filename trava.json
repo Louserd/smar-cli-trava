@@ -2,6 +2,13 @@
   "travado": false,
   "mensagem": "",
   "programas": {
-    "superavit": { "travado": false, "mensagem": "" }
+    "superavit": {
+      "travado": false,
+      "mensagem": ""
+    },
+    "teste-painel": {
+      "travado": true,
+      "mensagem": "TESTE DO PAINEL"
+    }
   }
 }
