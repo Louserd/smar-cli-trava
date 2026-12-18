@@ -3,7 +3,7 @@
   "mensagem": "",
   "programas": {
     "superavit": {
-      "travado": true,
+      "travado": false,
       "mensagem": ""
     }
   }
